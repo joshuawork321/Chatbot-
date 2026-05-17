@@ -7,7 +7,7 @@ logger = logging.getLogger(__name__)
 
 class GroqClientService:
     def __init__(self):
-        self.client = Groq(api_key=os.getenv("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"))
+        self.client = Groq(api_key=os.getenv("api_key"))
         self.model = "llama-3.3-70b-versatile"
 
     def generate_response(self, prompt, temperature=0.3):
